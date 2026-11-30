@@ -1,0 +1,16 @@
+{
+	"name": "ADF-Practial-Learnings",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "5cbeb4a9-bf4b-4ee7-af70-12642b261373",
+		"tenantId": "9e4907e8-5860-40de-9219-47645cf982cf"
+	}
+}
