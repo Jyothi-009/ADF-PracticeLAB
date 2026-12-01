@@ -28,7 +28,7 @@
 				"activities": [
 					{
 						"name": "Copy",
-						"description": "copy file",
+						"description": "Copy of data",
 						"type": "Copy",
 						"dependsOn": [],
 						"policy": {
@@ -158,7 +158,7 @@
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"linkedServiceName": {
-					"referenceName": "AzureBlobStorage2",
+					"referenceName": "AzureBlobStorage1",
 					"type": "LinkedServiceReference"
 				},
 				"annotations": [],
@@ -176,7 +176,7 @@
 				"schema": []
 			},
 			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/AzureBlobStorage2')]"
+				"[concat(variables('factoryId'), '/linkedServices/AzureBlobStorage1')]"
 			]
 		},
 		{
