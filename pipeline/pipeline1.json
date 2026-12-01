@@ -4,7 +4,7 @@
 		"activities": [
 			{
 				"name": "Copy",
-				"description": "copy file",
+				"description": "Copy of data",
 				"type": "Copy",
 				"dependsOn": [],
 				"policy": {
