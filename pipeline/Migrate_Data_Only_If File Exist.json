@@ -15,7 +15,7 @@
 				},
 				"typeProperties": {
 					"dataset": {
-						"referenceName": "Blob_Excel",
+						"referenceName": "Blob_CSV",
 						"type": "DatasetReference"
 					},
 					"fieldList": [
@@ -24,6 +24,9 @@
 					"storeSettings": {
 						"type": "AzureBlobStorageReadSettings",
 						"enablePartitionDiscovery": false
+					},
+					"formatSettings": {
+						"type": "DelimitedTextReadSettings"
 					}
 				}
 			}
