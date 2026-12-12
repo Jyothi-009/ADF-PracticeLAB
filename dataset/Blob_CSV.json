@@ -10,6 +10,7 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobStorageLocation",
+				"folderPath": "Output1",
 				"container": "adf-container"
 			},
 			"columnDelimiter": ",",
