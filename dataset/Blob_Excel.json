@@ -8,10 +8,9 @@
 		"annotations": [],
 		"type": "Excel",
 		"typeProperties": {
-			"sheetName": "Worksheet",
 			"location": {
 				"type": "AzureBlobStorageLocation",
-				"container": "adf-container"
+				"container": "adf-containers"
 			},
 			"firstRowAsHeader": true
 		},
