@@ -15,7 +15,7 @@
 				},
 				"typeProperties": {
 					"dataset": {
-						"referenceName": "Blob_CSV",
+						"referenceName": "excel_csv",
 						"type": "DatasetReference"
 					},
 					"fieldList": [
