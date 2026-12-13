@@ -216,7 +216,8 @@
 									"linkedServiceName": {
 										"referenceName": "AzureBlobStorage1",
 										"type": "LinkedServiceReference"
-									}
+									},
+									"path": ""
 								},
 								"enableLogging": true,
 								"storeSettings": {
