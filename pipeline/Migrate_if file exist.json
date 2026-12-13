@@ -77,10 +77,6 @@
 									"storeSettings": {
 										"type": "AzureBlobStorageReadSettings",
 										"recursive": true,
-										"wildcardFolderPath": {
-											"value": "@activity('Migrate_if file exist').output.sample_employee_details",
-											"type": "Expression"
-										},
 										"enablePartitionDiscovery": false
 									}
 								},
@@ -181,7 +177,7 @@
 							},
 							"inputs": [
 								{
-									"referenceName": "Tst_Blob_Source_Excel",
+									"referenceName": "Excel_Source",
 									"type": "DatasetReference"
 								}
 							],
