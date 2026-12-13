@@ -43,7 +43,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"expression": {
-						"value": "If_the_MetaData Exist",
+						"value": "@activity('Copy_Data').output",
 						"type": "Expression"
 					},
 					"ifFalseActivities": [
@@ -183,7 +183,7 @@
 							],
 							"outputs": [
 								{
-									"referenceName": "Tst_blob_desti_CSV",
+									"referenceName": "Copy_to_CSV",
 									"type": "DatasetReference"
 								}
 							]
