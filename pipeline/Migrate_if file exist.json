@@ -24,6 +24,7 @@
 					],
 					"storeSettings": {
 						"type": "AzureBlobStorageReadSettings",
+						"recursive": true,
 						"enablePartitionDiscovery": false
 					}
 				}
@@ -41,6 +42,10 @@
 				],
 				"userProperties": [],
 				"typeProperties": {
+					"expression": {
+						"value": "If_the_MetaData Exist",
+						"type": "Expression"
+					},
 					"ifFalseActivities": [
 						{
 							"name": "NoFileExist",
