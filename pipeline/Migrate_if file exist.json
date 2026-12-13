@@ -77,6 +77,10 @@
 									"storeSettings": {
 										"type": "AzureBlobStorageReadSettings",
 										"recursive": true,
+										"wildcardFolderPath": {
+											"value": "Employee",
+											"type": "Expression"
+										},
 										"enablePartitionDiscovery": false
 									}
 								},
@@ -231,6 +235,11 @@
 				}
 			}
 		],
+		"variables": {
+			"Sample": {
+				"type": "String"
+			}
+		},
 		"annotations": []
 	}
 }
