@@ -78,7 +78,7 @@
 										"type": "AzureBlobStorageReadSettings",
 										"recursive": true,
 										"wildcardFolderPath": {
-											"value": "@activity('Migrate_if file exist').outputEmployee",
+											"value": "@activity('Migrate_if file exist').output.Employee",
 											"type": "Expression"
 										},
 										"enablePartitionDiscovery": false
